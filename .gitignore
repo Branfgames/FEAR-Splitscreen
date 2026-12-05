@@ -1,0 +1,10 @@
+# Created by the build: SDK extraction, patched source, build output, packages, logs.
+/sdk/
+/src/
+/build/
+/build-release/
+/release/
+/game/
+/logs/
+__pycache__/
+*.pyc
